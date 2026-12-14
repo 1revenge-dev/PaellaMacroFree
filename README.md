@@ -5,7 +5,7 @@
 <h2 align="center">Preview</h2>
 
 <p align="center">
-  <img src="./screenshots/paella-preview.png" width="850" alt="Paella's Free Preview">
+  <img src="./screenshots/paella-preview.png" alt="Paella's Free" width="850">
 </p>
 
 **A lightweight, performance-focused macro utility built with C# and C++.**
