@@ -2,8 +2,10 @@
 
 ## Preview
 
+<h2 align="center">Preview</h2>
+
 <p align="center">
-  <img src="screenshots/paella-preview.png" width="850">
+  <img src="./screenshots/paella-preview.png" width="850" alt="Paella's Free Preview">
 </p>
 
 **A lightweight, performance-focused macro utility built with C# and C++.**
