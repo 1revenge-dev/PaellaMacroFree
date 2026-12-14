@@ -1,5 +1,11 @@
 # Paella's Free
 
+## Preview
+
+<p align="center">
+  <img src="screenshots/paella-preview.png" width="850">
+</p>
+
 **A lightweight, performance-focused macro utility built with C# and C++.**
 
 Paella's Free is a macro tool designed with simplicity, performance and customization in mind. Featuring a modern interface and a lightweight architecture, it aims to provide a smooth and straightforward user experience.
